@@ -294,7 +294,7 @@ Menampilkan satu buku berdasarkan id.
 
 ```json
 {
-  "message": "No query results for model [App\\Models\\Book] 999", ...
+  "message": "No query results for model [App\\Models\\Book] 999",
 }
 ```
 
@@ -418,7 +418,7 @@ Memperbarui data buku. Seluruh field wajib dikirim ulang (kecuali `isbn` yang bo
 
 ```json
 {
-  "message": "No query results for model [App\\Models\\Book] 99" ...
+  "message": "No query results for model [App\\Models\\Book] 99",
 }
 ```
 
@@ -442,7 +442,7 @@ Menghapus buku berdasarkan id.
 
 ```json
 {
-  "message": "No query results for model [App\\Models\\Book] 99" ...
+  "message": "No query results for model [App\\Models\\Book] 99",
 }
 ```
 
@@ -642,7 +642,7 @@ Menampilkan satu anggota berdasarkan id.
 
 ```json
 {
-  "message": "No query results for model [App\\Models\\Member] 100" ...
+  "message": "No query results for model [App\\Models\\Member] 100",
 }
 ```
 
@@ -1065,7 +1065,7 @@ Menandai peminjaman sebagai sudah dikembalikan. `status` menjadi `dikembalikan` 
 
 ```json
 {
-  "message": "No query results for model [App\\Models\\Loan] 100" ...
+  "message": "No query results for model [App\\Models\\Loan] 100",
 }
 ```
 
