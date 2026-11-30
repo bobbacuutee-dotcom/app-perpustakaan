@@ -1,6 +1,6 @@
 <!-- File: resources/views/partials/navbar.blade.php -->
 <nav>
-    <div class="brand">📚 Perpustakaan Digital Kampus</div>
+    <div class="brand">Perpustakaan Digital Kampus</div>
     @auth
         <ul>
             <li><a href="{{ route('dashboard') }}" class="{{ request()->routeIs('dashboard') ? 'active' : '' }}">Dashboard</a></li>

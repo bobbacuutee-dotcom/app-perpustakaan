@@ -36,17 +36,17 @@
                     <td>{{ $loan['tanggal_kembali'] }}</td>
                     <td><span class="badge badge-{{ $loan['status'] }}">{{ ucfirst($loan['status']) }}</span></td>
                     <td>
-                        <a href="{{ route('loans.show', $loan['id']) }}">Detail</a>
-                        |
-                        <a href="{{ route('loans.edit', $loan['id']) }}">Edit</a>
-                        |
+                        <a class='btn-detail'href="{{ route('loans.show', $loan['id']) }}">Detail</a>
+                        
+                        <a class='btn-edit' href="{{ route('loans.edit', $loan['id']) }}">Edit</a>
+                        
                         <form class="inline" action="{{ route('loans.destroy', $loan['id']) }}" method="POST">
                             @csrf
                             @method('DELETE')
-                            <button type="submit">Hapus</button>
+                            <button class='btn-delete' type="submit">Hapus</button>
                         </form>
                         @if ($loan['status'] === 'dipinjam')
-                            |
+                            
                             <form class="inline" action="{{ route('loans.kembalikan', $loan['id']) }}" method="POST">
                                 @csrf
                                 @method('PUT')

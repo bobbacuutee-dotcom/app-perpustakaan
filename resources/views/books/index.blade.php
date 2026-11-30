@@ -32,14 +32,14 @@
                     <td>{{ $book['stok'] }}</td>
                     <td>{{ $book['category']['nama_kategori'] }}</td>
                     <td>
-                        <a href="{{ route('books.show', $book['id']) }}">Detail</a>
-                        |
-                        <a href="{{ route('books.edit', $book['id']) }}">Edit</a>
-                        |
+                        <a class='btn-detail' href="{{ route('books.show', $book['id']) }}">Detail</a>
+                        
+                        <a class='btn-edit' href="{{ route('books.edit', $book['id']) }}">Edit</a>
+                        
                         <form class="inline" action="{{ route('books.destroy', $book['id']) }}" method="POST">
                             @csrf
                             @method('DELETE')
-                            <button type="submit">Hapus</button>
+                            <button class='btn-delete' type="submit">Hapus</button>
                         </form>
                     </td>
                 </tr>

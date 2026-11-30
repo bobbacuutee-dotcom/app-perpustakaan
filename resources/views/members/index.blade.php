@@ -5,7 +5,9 @@
 
 @section('content')
     <h1>Daftar Anggota</h1>
-    <a href="{{ route('members.create') }}" class="btn">+ Tambah Anggota</a>
+
+    <p><a href="{{ route('members.create') }}" class="btn">+ Tambah Anggota</a></p>
+
     <table>
         <thead>
             <tr>
@@ -28,14 +30,14 @@
                     <td>{{ $member['nomor_telepon'] }}</td> 
                     <td>{{ ucfirst($member['status']) }}</td>
                     <td>
-                        <a href="{{ route('members.show', $member->id) }}">Detail</a>
-                        |
-                        <a href="{{ route('members.edit', $member->id) }}">Edit</a>
-                        |
+                        <a class='btn-detail' href="{{ route('members.show', $member->id) }}">Detail</a>
+                        
+                        <a class='btn-edit' href="{{ route('members.edit', $member->id) }}">Edit</a>
+                        
                         <form class="inline" action="{{ route('members.destroy', $member->id) }}" method="POST">
                             @csrf
                             @method('DELETE')
-                            <button type="submit">Hapus</button>
+                            <button class='btn-delete' type="submit">Hapus</button>
                         </form>
                     </td>
                 </tr>
