@@ -39,6 +39,15 @@
         textarea, input, select { width: 100%; padding: 6px; margin-top: 4px; box-sizing: border-box; }
         .error { color: #b91c1c; font-size: 14px; margin-top: 4px; }
         .btn { margin-top: 20px; padding: 8px 16px; background: #2563eb; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+        .stats-grid { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
+        .stat-card { flex: 1; min-width: 160px; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; text-align: center; }
+        .stat-card .value { font-size: 32px; font-weight: bold; color: #1e3a8a; }
+        .stat-card .label { margin-top: 6px; color: #6b7280; font-size: 14px; }
+        .pagination { margin-top: 16px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+        .pagination a { color: #2563eb; text-decoration: none; }
+        .pagination a:hover { text-decoration: underline; }
+        .pagination .pagination-current { font-weight: bold; color: #1e3a8a; }
+        .pagination .pagination-disabled { color: #9ca3af; }
         footer { text-align: center; padding: 20px; color: #6b7280; font-size: 14px; border-top: 1px solid #e5e7eb; margin-top: 40px; }
     </style>
 </head>
